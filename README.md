@@ -144,16 +144,17 @@ The danger is the square: one address with 494 cookies on one day holds 121,771 
 ## How it works
 
 ```mermaid
+%%{init: {"flowchart": {"wrappingWidth": 260, "minNodeWidth": 50, "rankSpacing": 30, "nodeSpacing": 30, "diagramPadding": 10}}}%%
 flowchart LR
-    town["Simulated town"] --> log["Log<br/>time, cookie, kind, address"]
-    town --> truth["Truth<br/>who lives where"]
-    log --> days["1. Days<br/>who was where on which day"]
-    days --> quiet["2. Quiet places<br/>no crowds, no offices"]
-    quiet --> evidence["3. Evidence<br/>days met against days expected"]
-    evidence --> groups["4. Households<br/>most evidence inside the groups"]
-    groups --> devices["5. Devices<br/>old and new cookie joined"]
-    groups --> score["Precision, recall, F1"]
-    truth --> score
+    log["Log of a<br/>simulated town<br/>time, cookie,<br/>kind, address"] --> days["1. Days<br/>who was where<br/>on which day"]
+    days --> quiet["2. Quiet places<br/>no crowds,<br/>no offices"]
+    quiet --> evidence["3. Evidence<br/>days met against<br/>days expected"]
+    evidence --> groups["4. Households<br/>most evidence<br/>inside the groups"]
+    groups --> devices["5. Devices<br/>old and new<br/>cookie joined"]
+    groups --> score["Precision,<br/>recall, F1"]
+    truth["Truth<br/>who lives where"] --> score
+    devices & score ~~~ pad["...................."]:::pad
+    classDef pad fill:none,stroke:none,color:transparent
 ```
 
 | Step | What is done | Why |
