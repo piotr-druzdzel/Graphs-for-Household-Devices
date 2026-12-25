@@ -1,0 +1,168 @@
+{
+  "same address, any time": {
+    "choice": {},
+    "tried": 1,
+    "best_f1": 0.00147,
+    "f1": 0.00147,
+    "exact": 0.00052
+  },
+  "same address, same day": {
+    "choice": {},
+    "tried": 1,
+    "best_f1": 0.00148,
+    "f1": 0.00148,
+    "exact": 0.00052
+  },
+  "quiet addresses only": {
+    "choice": {
+      "crowd": 2
+    },
+    "tried": 10,
+    "best_f1": 0.00686,
+    "f1": 0.00686,
+    "exact": 0.04309
+  },
+  "met on several days": {
+    "choice": {
+      "crowd": 10,
+      "days": 5
+    },
+    "tried": 72,
+    "best_f1": 0.24346,
+    "f1": 0.24201,
+    "exact": 0.09502
+  },
+  "met on enough of their days": {
+    "choice": {
+      "crowd": 8,
+      "together": 0.8,
+      "least": 0.5
+    },
+    "tried": 432,
+    "best_f1": 0.50861,
+    "f1": 0.50861,
+    "exact": 0.1594
+  },
+  "best groups, not links": {
+    "choice": {
+      "crowd": 12,
+      "together": 0.2
+    },
+    "tried": 40,
+    "best_f1": 0.76168,
+    "f1": 0.76168,
+    "exact": 0.43821
+  },
+  "full method": {
+    "choice": {
+      "crowd": 14,
+      "together": 0.2,
+      "office_share": 0.4
+    },
+    "tried": 200,
+    "best_f1": 0.76901,
+    "f1": 0.76901,
+    "exact": 0.45535
+  },
+  "favourite address": {
+    "choice": {
+      "crowd": 14
+    },
+    "tried": 8,
+    "best_f1": 0.52512,
+    "f1": 0.52345,
+    "exact": 0.21807
+  },
+  "published recipe": {
+    "choice": {},
+    "tried": 1,
+    "best_f1": 0.46041,
+    "f1": 0.46041,
+    "exact": 0.23676
+  },
+  "published recipe, tuned": {
+    "choice": {
+      "crowd": 6,
+      "threshold": 0.0
+    },
+    "tried": 72,
+    "best_f1": 0.58989,
+    "f1": 0.58989,
+    "exact": 0.27362
+  },
+  "no crowd limit": {
+    "choice": {},
+    "tried": 1,
+    "best_f1": 0.07106,
+    "f1": 0.07106,
+    "exact": 0.26116
+  },
+  "no days": {
+    "choice": {
+      "crowd": 40,
+      "together": 0.4
+    },
+    "tried": 35,
+    "best_f1": 0.51405,
+    "f1": 0.51405,
+    "exact": 0.09242
+  },
+  "a fixed number of days": {
+    "choice": {
+      "days": 0.1
+    },
+    "tried": 9,
+    "best_f1": 0.63178,
+    "f1": 0.63178,
+    "exact": 0.24507
+  },
+  "single links": {
+    "choice": {
+      "crowd": 8,
+      "together": 0.7,
+      "least": 0.5,
+      "office_share": 0.4
+    },
+    "tried": 432,
+    "best_f1": 0.52248,
+    "f1": 0.52248,
+    "exact": 0.23416
+  },
+  "weaker when crowded": {
+    "choice": {
+      "crowd": 14,
+      "together": 0.04
+    },
+    "tried": 21,
+    "best_f1": 0.77098,
+    "f1": 0.77098,
+    "exact": 0.44341
+  },
+  "modularity": {
+    "choice": {
+      "resolution": 128
+    },
+    "tried": 9,
+    "best_f1": 0.74346,
+    "f1": 0.74346,
+    "exact": 0.25545
+  },
+  "devices first": {
+    "choice": {},
+    "tried": 1,
+    "best_f1": 0.7701,
+    "f1": 0.7701,
+    "exact": 0.45742
+  },
+  "split crowds": {
+    "choice": {
+      "crowd": 4,
+      "lag": 1,
+      "together": 0.2
+    },
+    "tried": 54,
+    "best_f1": 0.76812,
+    "f1": 0.76755,
+    "exact": 0.45794
+  }
+}

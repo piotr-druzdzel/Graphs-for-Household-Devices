@@ -1,0 +1,58 @@
+{
+  "phone_views_on_wifi": {
+    "measured": 0.65,
+    "town": {
+      "mean": 0.62208,
+      "plus_minus": 0.00562
+    }
+  },
+  "cookies_per_device": {
+    "measured": 2.5,
+    "town": {
+      "mean": 2.25508,
+      "plus_minus": 0.01612
+    }
+  },
+  "one_address": {
+    "measured": 0.366,
+    "town": {
+      "mean": 0.32469,
+      "plus_minus": 0.01355
+    }
+  },
+  "over_25_addresses": {
+    "measured": 0.137,
+    "town": {
+      "mean": 0.02481,
+      "plus_minus": 0.00245
+    }
+  },
+  "addresses_per_computer": {
+    "measured": 10.5,
+    "town": {
+      "mean": 5.29596,
+      "plus_minus": 0.17254
+    }
+  },
+  "recipe_matched": {
+    "measured": 0.90962,
+    "town": {
+      "mean": 0.87499,
+      "plus_minus": 0.00828
+    }
+  },
+  "recipe_precision": {
+    "measured": 0.908,
+    "town": {
+      "mean": 0.90493,
+      "plus_minus": 0.00187
+    }
+  },
+  "recipe_recall": {
+    "measured": 0.838,
+    "town": {
+      "mean": 0.97836,
+      "plus_minus": 0.00145
+    }
+  }
+}

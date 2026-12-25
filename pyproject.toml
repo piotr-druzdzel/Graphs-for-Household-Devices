@@ -1,0 +1,52 @@
+[project]
+name = "samehome"
+version = "1.0.0"
+description = "Which devices live in the same home? A household graph built from nothing but the times, cookies and addresses in a server log, measured on simulated towns."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "Piotr Drużdżel" }]
+requires-python = ">=3.12"
+dependencies = [
+    "igraph>=1.0.0",
+    "numpy>=2.5.5",
+    "polars>=2.2.0",
+    "typer>=0.29.5",
+]
+
+[project.scripts]
+samehome = "samehome.cli:app"
+
+[build-system]
+requires = ["uv_build>=0.11.17,<0.15.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "hypothesis>=6.160.0",
+    "matplotlib>=3.11.2",
+    "mypy>=2.5.0",
+    "pytest>=9.2.0",
+    "ruff>=0.17.8",
+]
+
+[tool.ruff]
+line-length = 100
+src = ["src", "tests", "experiments"]
+
+[tool.ruff.lint]
+select = ["E", "W", "F", "I", "B", "UP", "SIM", "C4", "NPY", "PTH", "RUF"]
+
+[tool.mypy]
+strict = true
+files = ["src", "tests", "experiments"]
+mypy_path = ["src", "experiments"]
+
+[[tool.mypy.overrides]]
+module = ["igraph.*"]
+ignore_missing_imports = true
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["experiments"]
+addopts = "-ra --strict-markers"

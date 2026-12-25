@@ -1,0 +1,1720 @@
+{
+  "days": {
+    "1": {
+      "same address, same day": {
+        "precision": {
+          "mean": 0.00073,
+          "plus_minus": 1e-05
+        },
+        "recall": {
+          "mean": 0.91351,
+          "plus_minus": 0.00336
+        },
+        "f1": {
+          "mean": 0.00146,
+          "plus_minus": 2e-05
+        }
+      },
+      "favourite address": {
+        "precision": {
+          "mean": 0.84668,
+          "plus_minus": 0.00986
+        },
+        "recall": {
+          "mean": 0.52159,
+          "plus_minus": 0.00605
+        },
+        "f1": {
+          "mean": 0.64549,
+          "plus_minus": 0.0067
+        }
+      },
+      "published recipe": {
+        "precision": {
+          "mean": 0.67624,
+          "plus_minus": 0.05384
+        },
+        "recall": {
+          "mean": 0.02064,
+          "plus_minus": 0.00088
+        },
+        "f1": {
+          "mean": 0.04004,
+          "plus_minus": 0.00167
+        }
+      },
+      "published recipe, tuned": {
+        "precision": {
+          "mean": 0.85706,
+          "plus_minus": 0.00691
+        },
+        "recall": {
+          "mean": 0.32265,
+          "plus_minus": 0.01174
+        },
+        "f1": {
+          "mean": 0.46863,
+          "plus_minus": 0.01278
+        }
+      },
+      "full method": {
+        "precision": {
+          "mean": 0.86584,
+          "plus_minus": 0.00821
+        },
+        "recall": {
+          "mean": 0.48196,
+          "plus_minus": 0.00558
+        },
+        "f1": {
+          "mean": 0.61917,
+          "plus_minus": 0.00506
+        }
+      }
+    },
+    "2": {
+      "same address, same day": {
+        "precision": {
+          "mean": 0.00063,
+          "plus_minus": 0.0
+        },
+        "recall": {
+          "mean": 0.93686,
+          "plus_minus": 0.00289
+        },
+        "f1": {
+          "mean": 0.00126,
+          "plus_minus": 1e-05
+        }
+      },
+      "favourite address": {
+        "precision": {
+          "mean": 0.80092,
+          "plus_minus": 0.00811
+        },
+        "recall": {
+          "mean": 0.52805,
+          "plus_minus": 0.00613
+        },
+        "f1": {
+          "mean": 0.63646,
+          "plus_minus": 0.00667
+        }
+      },
+      "published recipe": {
+        "precision": {
+          "mean": 0.78378,
+          "plus_minus": 0.02082
+        },
+        "recall": {
+          "mean": 0.06403,
+          "plus_minus": 0.0033
+        },
+        "f1": {
+          "mean": 0.11835,
+          "plus_minus": 0.00574
+        }
+      },
+      "published recipe, tuned": {
+        "precision": {
+          "mean": 0.84847,
+          "plus_minus": 0.00861
+        },
+        "recall": {
+          "mean": 0.33788,
+          "plus_minus": 0.01468
+        },
+        "f1": {
+          "mean": 0.48298,
+          "plus_minus": 0.01535
+        }
+      },
+      "full method": {
+        "precision": {
+          "mean": 0.87869,
+          "plus_minus": 0.00511
+        },
+        "recall": {
+          "mean": 0.54279,
+          "plus_minus": 0.00447
+        },
+        "f1": {
+          "mean": 0.67104,
+          "plus_minus": 0.00462
+        }
+      }
+    },
+    "3": {
+      "same address, same day": {
+        "precision": {
+          "mean": 0.0006,
+          "plus_minus": 1e-05
+        },
+        "recall": {
+          "mean": 0.94375,
+          "plus_minus": 0.0021
+        },
+        "f1": {
+          "mean": 0.00121,
+          "plus_minus": 1e-05
+        }
+      },
+      "favourite address": {
+        "precision": {
+          "mean": 0.77388,
+          "plus_minus": 0.00698
+        },
+        "recall": {
+          "mean": 0.52744,
+          "plus_minus": 0.00582
+        },
+        "f1": {
+          "mean": 0.62731,
+          "plus_minus": 0.00616
+        }
+      },
+      "published recipe": {
+        "precision": {
+          "mean": 0.82775,
+          "plus_minus": 0.01422
+        },
+        "recall": {
+          "mean": 0.11829,
+          "plus_minus": 0.00384
+        },
+        "f1": {
+          "mean": 0.20692,
+          "plus_minus": 0.00556
+        }
+      },
+      "published recipe, tuned": {
+        "precision": {
+          "mean": 0.8473,
+          "plus_minus": 0.00789
+        },
+        "recall": {
+          "mean": 0.3678,
+          "plus_minus": 0.01436
+        },
+        "f1": {
+          "mean": 0.51269,
+          "plus_minus": 0.01447
+        }
+      },
+      "full method": {
+        "precision": {
+          "mean": 0.88917,
+          "plus_minus": 0.00385
+        },
+        "recall": {
+          "mean": 0.57723,
+          "plus_minus": 0.00577
+        },
+        "f1": {
+          "mean": 0.7,
+          "plus_minus": 0.00492
+        }
+      }
+    },
+    "5": {
+      "same address, same day": {
+        "precision": {
+          "mean": 0.0006,
+          "plus_minus": 1e-05
+        },
+        "recall": {
+          "mean": 0.94801,
+          "plus_minus": 0.00217
+        },
+        "f1": {
+          "mean": 0.00119,
+          "plus_minus": 1e-05
+        }
+      },
+      "favourite address": {
+        "precision": {
+          "mean": 0.74129,
+          "plus_minus": 0.00912
+        },
+        "recall": {
+          "mean": 0.5246,
+          "plus_minus": 0.00743
+        },
+        "f1": {
+          "mean": 0.61438,
+          "plus_minus": 0.00783
+        }
+      },
+      "published recipe": {
+        "precision": {
+          "mean": 0.84469,
+          "plus_minus": 0.01488
+        },
+        "recall": {
+          "mean": 0.21207,
+          "plus_minus": 0.00445
+        },
+        "f1": {
+          "mean": 0.33896,
+          "plus_minus": 0.00597
+        }
+      },
+      "published recipe, tuned": {
+        "precision": {
+          "mean": 0.84599,
+          "plus_minus": 0.00766
+        },
+        "recall": {
+          "mean": 0.41049,
+          "plus_minus": 0.01404
+        },
+        "f1": {
+          "mean": 0.55251,
+          "plus_minus": 0.01285
+        }
+      },
+      "full method": {
+        "precision": {
+          "mean": 0.90552,
+          "plus_minus": 0.00319
+        },
+        "recall": {
+          "mean": 0.60799,
+          "plus_minus": 0.00459
+        },
+        "f1": {
+          "mean": 0.72749,
+          "plus_minus": 0.00352
+        }
+      }
+    },
+    "7": {
+      "same address, same day": {
+        "precision": {
+          "mean": 0.0006,
+          "plus_minus": 1e-05
+        },
+        "recall": {
+          "mean": 0.95089,
+          "plus_minus": 0.00221
+        },
+        "f1": {
+          "mean": 0.00121,
+          "plus_minus": 1e-05
+        }
+      },
+      "favourite address": {
+        "precision": {
+          "mean": 0.72961,
+          "plus_minus": 0.01312
+        },
+        "recall": {
+          "mean": 0.53081,
+          "plus_minus": 0.00832
+        },
+        "f1": {
+          "mean": 0.6145,
+          "plus_minus": 0.00972
+        }
+      },
+      "published recipe": {
+        "precision": {
+          "mean": 0.87613,
+          "plus_minus": 0.00995
+        },
+        "recall": {
+          "mean": 0.27936,
+          "plus_minus": 0.00609
+        },
+        "f1": {
+          "mean": 0.42359,
+          "plus_minus": 0.00776
+        }
+      },
+      "published recipe, tuned": {
+        "precision": {
+          "mean": 0.86113,
+          "plus_minus": 0.0051
+        },
+        "recall": {
+          "mean": 0.42802,
+          "plus_minus": 0.01272
+        },
+        "f1": {
+          "mean": 0.57162,
+          "plus_minus": 0.0114
+        }
+      },
+      "full method": {
+        "precision": {
+          "mean": 0.91943,
+          "plus_minus": 0.00418
+        },
+        "recall": {
+          "mean": 0.64841,
+          "plus_minus": 0.0063
+        },
+        "f1": {
+          "mean": 0.76044,
+          "plus_minus": 0.00391
+        }
+      }
+    },
+    "10": {
+      "same address, same day": {
+        "precision": {
+          "mean": 0.00062,
+          "plus_minus": 1e-05
+        },
+        "recall": {
+          "mean": 0.95319,
+          "plus_minus": 0.00227
+        },
+        "f1": {
+          "mean": 0.00124,
+          "plus_minus": 1e-05
+        }
+      },
+      "favourite address": {
+        "precision": {
+          "mean": 0.69882,
+          "plus_minus": 0.01565
+        },
+        "recall": {
+          "mean": 0.50858,
+          "plus_minus": 0.00833
+        },
+        "f1": {
+          "mean": 0.58866,
+          "plus_minus": 0.01049
+        }
+      },
+      "published recipe": {
+        "precision": {
+          "mean": 0.8677,
+          "plus_minus": 0.01311
+        },
+        "recall": {
+          "mean": 0.31525,
+          "plus_minus": 0.00597
+        },
+        "f1": {
+          "mean": 0.46244,
+          "plus_minus": 0.00783
+        }
+      },
+      "published recipe, tuned": {
+        "precision": {
+          "mean": 0.85237,
+          "plus_minus": 0.0064
+        },
+        "recall": {
+          "mean": 0.44737,
+          "plus_minus": 0.01269
+        },
+        "f1": {
+          "mean": 0.5866,
+          "plus_minus": 0.01136
+        }
+      },
+      "full method": {
+        "precision": {
+          "mean": 0.92525,
+          "plus_minus": 0.00465
+        },
+        "recall": {
+          "mean": 0.64339,
+          "plus_minus": 0.00525
+        },
+        "f1": {
+          "mean": 0.75896,
+          "plus_minus": 0.00386
+        }
+      }
+    },
+    "14": {
+      "same address, same day": {
+        "precision": {
+          "mean": 0.00065,
+          "plus_minus": 1e-05
+        },
+        "recall": {
+          "mean": 0.95471,
+          "plus_minus": 0.00204
+        },
+        "f1": {
+          "mean": 0.0013,
+          "plus_minus": 1e-05
+        }
+      },
+      "favourite address": {
+        "precision": {
+          "mean": 0.67505,
+          "plus_minus": 0.0181
+        },
+        "recall": {
+          "mean": 0.48573,
+          "plus_minus": 0.01015
+        },
+        "f1": {
+          "mean": 0.56486,
+          "plus_minus": 0.01226
+        }
+      },
+      "published recipe": {
+        "precision": {
+          "mean": 0.86797,
+          "plus_minus": 0.00765
+        },
+        "recall": {
+          "mean": 0.3285,
+          "plus_minus": 0.0051
+        },
+        "f1": {
+          "mean": 0.47659,
+          "plus_minus": 0.00616
+        }
+      },
+      "published recipe, tuned": {
+        "precision": {
+          "mean": 0.85435,
+          "plus_minus": 0.00449
+        },
+        "recall": {
+          "mean": 0.44849,
+          "plus_minus": 0.0132
+        },
+        "f1": {
+          "mean": 0.58801,
+          "plus_minus": 0.01157
+        }
+      },
+      "full method": {
+        "precision": {
+          "mean": 0.93406,
+          "plus_minus": 0.00477
+        },
+        "recall": {
+          "mean": 0.64536,
+          "plus_minus": 0.00638
+        },
+        "f1": {
+          "mean": 0.76328,
+          "plus_minus": 0.00458
+        }
+      }
+    },
+    "21": {
+      "same address, same day": {
+        "precision": {
+          "mean": 0.0007,
+          "plus_minus": 1e-05
+        },
+        "recall": {
+          "mean": 0.95627,
+          "plus_minus": 0.00223
+        },
+        "f1": {
+          "mean": 0.0014,
+          "plus_minus": 1e-05
+        }
+      },
+      "favourite address": {
+        "precision": {
+          "mean": 0.65416,
+          "plus_minus": 0.02
+        },
+        "recall": {
+          "mean": 0.45076,
+          "plus_minus": 0.01301
+        },
+        "f1": {
+          "mean": 0.53365,
+          "plus_minus": 0.01494
+        }
+      },
+      "published recipe": {
+        "precision": {
+          "mean": 0.78578,
+          "plus_minus": 0.10275
+        },
+        "recall": {
+          "mean": 0.31629,
+          "plus_minus": 0.00361
+        },
+        "f1": {
+          "mean": 0.44773,
+          "plus_minus": 0.02278
+        }
+      },
+      "published recipe, tuned": {
+        "precision": {
+          "mean": 0.85064,
+          "plus_minus": 0.00841
+        },
+        "recall": {
+          "mean": 0.44673,
+          "plus_minus": 0.01304
+        },
+        "f1": {
+          "mean": 0.58568,
+          "plus_minus": 0.0124
+        }
+      },
+      "full method": {
+        "precision": {
+          "mean": 0.94437,
+          "plus_minus": 0.00383
+        },
+        "recall": {
+          "mean": 0.63517,
+          "plus_minus": 0.00858
+        },
+        "f1": {
+          "mean": 0.75945,
+          "plus_minus": 0.00651
+        }
+      }
+    },
+    "28": {
+      "same address, same day": {
+        "precision": {
+          "mean": 0.00075,
+          "plus_minus": 1e-05
+        },
+        "recall": {
+          "mean": 0.95743,
+          "plus_minus": 0.00249
+        },
+        "f1": {
+          "mean": 0.00151,
+          "plus_minus": 2e-05
+        }
+      },
+      "favourite address": {
+        "precision": {
+          "mean": 0.64114,
+          "plus_minus": 0.02107
+        },
+        "recall": {
+          "mean": 0.42315,
+          "plus_minus": 0.014
+        },
+        "f1": {
+          "mean": 0.50971,
+          "plus_minus": 0.01582
+        }
+      },
+      "published recipe": {
+        "precision": {
+          "mean": 0.61382,
+          "plus_minus": 0.13316
+        },
+        "recall": {
+          "mean": 0.29846,
+          "plus_minus": 0.00442
+        },
+        "f1": {
+          "mean": 0.39499,
+          "plus_minus": 0.02965
+        }
+      },
+      "published recipe, tuned": {
+        "precision": {
+          "mean": 0.78432,
+          "plus_minus": 0.11293
+        },
+        "recall": {
+          "mean": 0.43967,
+          "plus_minus": 0.01259
+        },
+        "f1": {
+          "mean": 0.5579,
+          "plus_minus": 0.04077
+        }
+      },
+      "full method": {
+        "precision": {
+          "mean": 0.95,
+          "plus_minus": 0.00328
+        },
+        "recall": {
+          "mean": 0.62621,
+          "plus_minus": 0.00934
+        },
+        "f1": {
+          "mean": 0.75477,
+          "plus_minus": 0.00684
+        }
+      }
+    },
+    "42": {
+      "same address, same day": {
+        "precision": {
+          "mean": 0.00084,
+          "plus_minus": 1e-05
+        },
+        "recall": {
+          "mean": 0.9603,
+          "plus_minus": 0.00285
+        },
+        "f1": {
+          "mean": 0.00168,
+          "plus_minus": 2e-05
+        }
+      },
+      "favourite address": {
+        "precision": {
+          "mean": 0.6181,
+          "plus_minus": 0.01879
+        },
+        "recall": {
+          "mean": 0.3772,
+          "plus_minus": 0.01414
+        },
+        "f1": {
+          "mean": 0.4684,
+          "plus_minus": 0.01551
+        }
+      },
+      "published recipe": {
+        "precision": {
+          "mean": 0.47511,
+          "plus_minus": 0.02087
+        },
+        "recall": {
+          "mean": 0.26547,
+          "plus_minus": 0.00381
+        },
+        "f1": {
+          "mean": 0.34043,
+          "plus_minus": 0.00753
+        }
+      },
+      "published recipe, tuned": {
+        "precision": {
+          "mean": 0.61322,
+          "plus_minus": 0.12417
+        },
+        "recall": {
+          "mean": 0.4232,
+          "plus_minus": 0.01346
+        },
+        "f1": {
+          "mean": 0.49117,
+          "plus_minus": 0.03307
+        }
+      },
+      "full method": {
+        "precision": {
+          "mean": 0.95723,
+          "plus_minus": 0.00316
+        },
+        "recall": {
+          "mean": 0.61155,
+          "plus_minus": 0.01006
+        },
+        "f1": {
+          "mean": 0.74622,
+          "plus_minus": 0.00769
+        }
+      }
+    },
+    "56": {
+      "same address, same day": {
+        "precision": {
+          "mean": 0.00091,
+          "plus_minus": 1e-05
+        },
+        "recall": {
+          "mean": 0.96189,
+          "plus_minus": 0.00283
+        },
+        "f1": {
+          "mean": 0.00182,
+          "plus_minus": 3e-05
+        }
+      },
+      "favourite address": {
+        "precision": {
+          "mean": 0.59237,
+          "plus_minus": 0.02006
+        },
+        "recall": {
+          "mean": 0.33995,
+          "plus_minus": 0.01494
+        },
+        "f1": {
+          "mean": 0.43193,
+          "plus_minus": 0.01704
+        }
+      },
+      "published recipe": {
+        "precision": {
+          "mean": 0.48187,
+          "plus_minus": 0.02207
+        },
+        "recall": {
+          "mean": 0.24236,
+          "plus_minus": 0.00419
+        },
+        "f1": {
+          "mean": 0.32228,
+          "plus_minus": 0.00698
+        }
+      },
+      "published recipe, tuned": {
+        "precision": {
+          "mean": 0.55683,
+          "plus_minus": 0.08081
+        },
+        "recall": {
+          "mean": 0.41138,
+          "plus_minus": 0.01355
+        },
+        "f1": {
+          "mean": 0.46922,
+          "plus_minus": 0.02421
+        }
+      },
+      "full method": {
+        "precision": {
+          "mean": 0.96147,
+          "plus_minus": 0.00287
+        },
+        "recall": {
+          "mean": 0.60262,
+          "plus_minus": 0.01035
+        },
+        "f1": {
+          "mean": 0.74079,
+          "plus_minus": 0.00814
+        }
+      }
+    }
+  },
+  "days_if_cookies_were_kept": {
+    "1": {
+      "full method": {
+        "precision": {
+          "mean": 0.86464,
+          "plus_minus": 0.00825
+        },
+        "recall": {
+          "mean": 0.48425,
+          "plus_minus": 0.00515
+        },
+        "f1": {
+          "mean": 0.62076,
+          "plus_minus": 0.00499
+        }
+      }
+    },
+    "2": {
+      "full method": {
+        "precision": {
+          "mean": 0.87742,
+          "plus_minus": 0.00511
+        },
+        "recall": {
+          "mean": 0.55008,
+          "plus_minus": 0.00477
+        },
+        "f1": {
+          "mean": 0.67621,
+          "plus_minus": 0.00502
+        }
+      }
+    },
+    "3": {
+      "full method": {
+        "precision": {
+          "mean": 0.88827,
+          "plus_minus": 0.00338
+        },
+        "recall": {
+          "mean": 0.59018,
+          "plus_minus": 0.00524
+        },
+        "f1": {
+          "mean": 0.70916,
+          "plus_minus": 0.00436
+        }
+      }
+    },
+    "5": {
+      "full method": {
+        "precision": {
+          "mean": 0.90632,
+          "plus_minus": 0.00407
+        },
+        "recall": {
+          "mean": 0.62927,
+          "plus_minus": 0.00571
+        },
+        "f1": {
+          "mean": 0.74277,
+          "plus_minus": 0.00426
+        }
+      }
+    },
+    "7": {
+      "full method": {
+        "precision": {
+          "mean": 0.92109,
+          "plus_minus": 0.00398
+        },
+        "recall": {
+          "mean": 0.67438,
+          "plus_minus": 0.00716
+        },
+        "f1": {
+          "mean": 0.77861,
+          "plus_minus": 0.00468
+        }
+      }
+    },
+    "10": {
+      "full method": {
+        "precision": {
+          "mean": 0.92608,
+          "plus_minus": 0.00492
+        },
+        "recall": {
+          "mean": 0.68174,
+          "plus_minus": 0.00745
+        },
+        "f1": {
+          "mean": 0.78529,
+          "plus_minus": 0.00533
+        }
+      }
+    },
+    "14": {
+      "full method": {
+        "precision": {
+          "mean": 0.9315,
+          "plus_minus": 0.0049
+        },
+        "recall": {
+          "mean": 0.69316,
+          "plus_minus": 0.00683
+        },
+        "f1": {
+          "mean": 0.79481,
+          "plus_minus": 0.00462
+        }
+      }
+    },
+    "21": {
+      "full method": {
+        "precision": {
+          "mean": 0.93928,
+          "plus_minus": 0.00451
+        },
+        "recall": {
+          "mean": 0.70044,
+          "plus_minus": 0.0065
+        },
+        "f1": {
+          "mean": 0.80242,
+          "plus_minus": 0.00395
+        }
+      }
+    },
+    "28": {
+      "full method": {
+        "precision": {
+          "mean": 0.94222,
+          "plus_minus": 0.00277
+        },
+        "recall": {
+          "mean": 0.70479,
+          "plus_minus": 0.00677
+        },
+        "f1": {
+          "mean": 0.80636,
+          "plus_minus": 0.00458
+        }
+      }
+    },
+    "42": {
+      "full method": {
+        "precision": {
+          "mean": 0.94222,
+          "plus_minus": 0.00439
+        },
+        "recall": {
+          "mean": 0.70892,
+          "plus_minus": 0.00776
+        },
+        "f1": {
+          "mean": 0.80903,
+          "plus_minus": 0.00517
+        }
+      }
+    },
+    "56": {
+      "full method": {
+        "precision": {
+          "mean": 0.93526,
+          "plus_minus": 0.0062
+        },
+        "recall": {
+          "mean": 0.71108,
+          "plus_minus": 0.0076
+        },
+        "f1": {
+          "mean": 0.80786,
+          "plus_minus": 0.00574
+        }
+      }
+    }
+  },
+  "without": {
+    "homes online through a mobile network": {
+      "mean": 0.0859,
+      "plus_minus": 0.00691
+    },
+    "home lines that share an address": {
+      "mean": 0.06241,
+      "plus_minus": 0.00668
+    },
+    "home addresses that change": {
+      "mean": 0.00443,
+      "plus_minus": 0.00038
+    },
+    "offices": {
+      "mean": 0.00314,
+      "plus_minus": 0.00195
+    },
+    "public Wi-Fi": {
+      "mean": 0.00029,
+      "plus_minus": 0.00015
+    },
+    "guests and partners": {
+      "mean": 0.01041,
+      "plus_minus": 0.00094
+    },
+    "VPNs": {
+      "mean": 0.02865,
+      "plus_minus": 0.00286
+    },
+    "deleted cookies": {
+      "mean": 0.05058,
+      "plus_minus": 0.00571
+    },
+    "second browsers": {
+      "mean": 0.00473,
+      "plus_minus": 0.00323
+    },
+    "robots and crawlers": {
+      "mean": 0.00305,
+      "plus_minus": 0.00084
+    },
+    "all of these": {
+      "mean": 0.24221,
+      "plus_minus": 0.0061
+    }
+  },
+  "default": {
+    "mean": 0.75521,
+    "plus_minus": 0.0059
+  },
+  "assumptions": {
+    "employed": [
+      {
+        "value": 0.4,
+        "mean": 0.00474,
+        "plus_minus": 0.00156
+      },
+      {
+        "value": 0.75,
+        "mean": -0.00828,
+        "plus_minus": 0.00407
+      }
+    ],
+    "home_office_always": [
+      {
+        "value": 0.02,
+        "mean": -0.00278,
+        "plus_minus": 0.00373
+      },
+      {
+        "value": 0.3,
+        "mean": 0.00471,
+        "plus_minus": 0.00231
+      }
+    ],
+    "home_office_sometimes": [
+      {
+        "value": 0.05,
+        "mean": -0.00174,
+        "plus_minus": 0.0019
+      },
+      {
+        "value": 0.4,
+        "mean": 0.00257,
+        "plus_minus": 0.00135
+      }
+    ],
+    "shift_work": [
+      {
+        "value": 0.0,
+        "mean": 0.0001,
+        "plus_minus": 0.00239
+      },
+      {
+        "value": 0.4,
+        "mean": -0.00076,
+        "plus_minus": 0.00443
+      }
+    ],
+    "partner_elsewhere": [
+      {
+        "value": 0.0,
+        "mean": 0.00321,
+        "plus_minus": 0.00065
+      },
+      {
+        "value": 0.18,
+        "mean": -0.00532,
+        "plus_minus": 0.00177
+      }
+    ],
+    "partner_nights": [
+      {
+        "value": 1.0,
+        "mean": 0.00251,
+        "plus_minus": 0.00178
+      },
+      {
+        "value": 4.5,
+        "mean": -0.00235,
+        "plus_minus": 0.00211
+      }
+    ],
+    "visits_per_day": [
+      {
+        "value": 0.5,
+        "mean": -0.12033,
+        "plus_minus": 0.00988
+      },
+      {
+        "value": 5.0,
+        "mean": 0.01507,
+        "plus_minus": 0.005
+      }
+    ],
+    "mobile_only": [
+      {
+        "value": 0.02,
+        "mean": 0.0786,
+        "plus_minus": 0.01428
+      },
+      {
+        "value": 0.3,
+        "mean": -0.09726,
+        "plus_minus": 0.01442
+      }
+    ],
+    "shared_line": [
+      {
+        "value": 0.0,
+        "mean": 0.06451,
+        "plus_minus": 0.01046
+      },
+      {
+        "value": 0.4,
+        "mean": -0.2096,
+        "plus_minus": 0.00961
+      }
+    ],
+    "homes_per_shared_address": [
+      {
+        "value": 16,
+        "mean": 0.0,
+        "plus_minus": 0.0
+      },
+      {
+        "value": 512,
+        "mean": 0.0,
+        "plus_minus": 0.0
+      }
+    ],
+    "shared_address_days": [
+      {
+        "value": 1.0,
+        "mean": 0.0,
+        "plus_minus": 0.0
+      },
+      {
+        "value": 28.0,
+        "mean": 0.0,
+        "plus_minus": 0.0
+      }
+    ],
+    "daily_change": [
+      {
+        "value": 0.0,
+        "mean": 0.00366,
+        "plus_minus": 0.0007
+      },
+      {
+        "value": 0.6,
+        "mean": -0.00936,
+        "plus_minus": 0.00161
+      }
+    ],
+    "weekly_change": [
+      {
+        "value": 0.0,
+        "mean": 0.00018,
+        "plus_minus": 0.00093
+      },
+      {
+        "value": 0.2,
+        "mean": -0.0009,
+        "plus_minus": 0.00148
+      }
+    ],
+    "days_between_changes": [
+      {
+        "value": 14.0,
+        "mean": -0.0015,
+        "plus_minus": 0.00254
+      },
+      {
+        "value": 180.0,
+        "mean": 0.00031,
+        "plus_minus": 0.00192
+      }
+    ],
+    "spare_addresses": [
+      {
+        "value": 0.05,
+        "mean": -0.00143,
+        "plus_minus": 0.00139
+      },
+      {
+        "value": 1.0,
+        "mean": 0.00097,
+        "plus_minus": 0.00104
+      }
+    ],
+    "phones_per_mobile_address": [
+      {
+        "value": 30,
+        "mean": -0.00027,
+        "plus_minus": 0.00043
+      },
+      {
+        "value": 1000,
+        "mean": 0.0,
+        "plus_minus": 0.0
+      }
+    ],
+    "mobile_address_hours": [
+      {
+        "value": 1.0,
+        "mean": 0.0,
+        "plus_minus": 0.0
+      },
+      {
+        "value": 48.0,
+        "mean": 0.0,
+        "plus_minus": 0.0
+      }
+    ],
+    "wifi_at_home": [
+      {
+        "value": 0.55,
+        "mean": -0.07349,
+        "plus_minus": 0.01142
+      },
+      {
+        "value": 0.98,
+        "mean": 0.01199,
+        "plus_minus": 0.01577
+      }
+    ],
+    "wifi_at_work": [
+      {
+        "value": 0.1,
+        "mean": 1e-05,
+        "plus_minus": 0.00044
+      },
+      {
+        "value": 0.9,
+        "mean": 0.00013,
+        "plus_minus": 0.00019
+      }
+    ],
+    "laptop_to_work": [
+      {
+        "value": 0.1,
+        "mean": 0.00209,
+        "plus_minus": 0.00308
+      },
+      {
+        "value": 0.8,
+        "mean": -0.00412,
+        "plus_minus": 0.00366
+      }
+    ],
+    "office_computers": [
+      {
+        "value": 0.0,
+        "mean": -0.00208,
+        "plus_minus": 0.00253
+      },
+      {
+        "value": 0.6,
+        "mean": -0.00122,
+        "plus_minus": 0.00198
+      }
+    ],
+    "cafes": [
+      {
+        "value": 0.5,
+        "mean": 0.00029,
+        "plus_minus": 0.00021
+      },
+      {
+        "value": 8.0,
+        "mean": 0.00026,
+        "plus_minus": 0.00025
+      }
+    ],
+    "cafe_visits": [
+      {
+        "value": 0.2,
+        "mean": 0.00136,
+        "plus_minus": 0.00119
+      },
+      {
+        "value": 3.0,
+        "mean": -0.00144,
+        "plus_minus": 0.00191
+      }
+    ],
+    "wifi_in_cafe": [
+      {
+        "value": 0.1,
+        "mean": 0.00023,
+        "plus_minus": 0.00056
+      },
+      {
+        "value": 0.8,
+        "mean": -6e-05,
+        "plus_minus": 0.00048
+      }
+    ],
+    "guest_evenings": [
+      {
+        "value": 0.2,
+        "mean": 0.00469,
+        "plus_minus": 0.00212
+      },
+      {
+        "value": 2.0,
+        "mean": -0.0141,
+        "plus_minus": 0.00315
+      }
+    ],
+    "wifi_as_guest": [
+      {
+        "value": 0.2,
+        "mean": 0.0021,
+        "plus_minus": 0.00055
+      },
+      {
+        "value": 0.95,
+        "mean": -0.00188,
+        "plus_minus": 0.00052
+      }
+    ],
+    "vpn": [
+      {
+        "value": 0.0,
+        "mean": 0.02942,
+        "plus_minus": 0.00642
+      },
+      {
+        "value": 0.12,
+        "mean": -0.08196,
+        "plus_minus": 0.01038
+      }
+    ],
+    "devices_per_vpn_exit": [
+      {
+        "value": 2,
+        "mean": 0.00428,
+        "plus_minus": 0.00083
+      },
+      {
+        "value": 40,
+        "mean": 0.00623,
+        "plus_minus": 0.00139
+      }
+    ],
+    "vpn_exit_days": [
+      {
+        "value": 1.0,
+        "mean": 0.0031,
+        "plus_minus": 0.00094
+      },
+      {
+        "value": 28.0,
+        "mean": -0.00388,
+        "plus_minus": 0.0012
+      }
+    ],
+    "serial_deleters": [
+      {
+        "value": 0.0,
+        "mean": 0.0397,
+        "plus_minus": 0.00937
+      },
+      {
+        "value": 0.25,
+        "mean": -0.04121,
+        "plus_minus": 0.01052
+      }
+    ],
+    "cookie_resets": [
+      {
+        "value": 0.0,
+        "mean": 0.00031,
+        "plus_minus": 0.00449
+      },
+      {
+        "value": 1.5,
+        "mean": -0.01937,
+        "plus_minus": 0.00736
+      }
+    ],
+    "second_browser": [
+      {
+        "value": 0.0,
+        "mean": 0.00285,
+        "plus_minus": 0.00633
+      },
+      {
+        "value": 0.6,
+        "mean": -0.00241,
+        "plus_minus": 0.0056
+      }
+    ],
+    "crawlers": [
+      {
+        "value": 0.0,
+        "mean": 0.00208,
+        "plus_minus": 0.0015
+      },
+      {
+        "value": 10.0,
+        "mean": -0.01,
+        "plus_minus": 0.00176
+      }
+    ],
+    "proxy_robots": [
+      {
+        "value": 0.0,
+        "mean": 0.00052,
+        "plus_minus": 0.00111
+      },
+      {
+        "value": 5.0,
+        "mean": 0.00032,
+        "plus_minus": 0.00061
+      }
+    ]
+  },
+  "random_towns": [
+    {
+      "favourite address": 0.10017,
+      "published recipe": 0.37062,
+      "published recipe, tuned": 0.35215,
+      "full method": 0.69817
+    },
+    {
+      "favourite address": 0.36946,
+      "published recipe": 0.44152,
+      "published recipe, tuned": 0.49683,
+      "full method": 0.77872
+    },
+    {
+      "favourite address": 0.50694,
+      "published recipe": 0.25698,
+      "published recipe, tuned": 0.3844,
+      "full method": 0.75111
+    },
+    {
+      "favourite address": 0.35684,
+      "published recipe": 0.21502,
+      "published recipe, tuned": 0.38372,
+      "full method": 0.59741
+    },
+    {
+      "favourite address": 0.26456,
+      "published recipe": 0.22881,
+      "published recipe, tuned": 0.42744,
+      "full method": 0.43518
+    },
+    {
+      "favourite address": 0.08905,
+      "published recipe": 0.29125,
+      "published recipe, tuned": 0.35213,
+      "full method": 0.59099
+    },
+    {
+      "favourite address": 0.55488,
+      "published recipe": 0.2806,
+      "published recipe, tuned": 0.53377,
+      "full method": 0.64631
+    },
+    {
+      "favourite address": 0.31882,
+      "published recipe": 0.16506,
+      "published recipe, tuned": 0.47797,
+      "full method": 0.63143
+    },
+    {
+      "favourite address": 0.11257,
+      "published recipe": 0.32505,
+      "published recipe, tuned": 0.52612,
+      "full method": 0.59774
+    },
+    {
+      "favourite address": 0.10565,
+      "published recipe": 0.20384,
+      "published recipe, tuned": 0.32283,
+      "full method": 0.47986
+    },
+    {
+      "favourite address": 0.32009,
+      "published recipe": 0.47111,
+      "published recipe, tuned": 0.64465,
+      "full method": 0.73181
+    },
+    {
+      "favourite address": 0.45283,
+      "published recipe": 0.36407,
+      "published recipe, tuned": 0.46373,
+      "full method": 0.63928
+    },
+    {
+      "favourite address": 0.32231,
+      "published recipe": 0.35672,
+      "published recipe, tuned": 0.57812,
+      "full method": 0.63683
+    },
+    {
+      "favourite address": 0.07764,
+      "published recipe": 0.18168,
+      "published recipe, tuned": 0.32538,
+      "full method": 0.50319
+    },
+    {
+      "favourite address": 0.31839,
+      "published recipe": 0.21179,
+      "published recipe, tuned": 0.16159,
+      "full method": 0.69171
+    },
+    {
+      "favourite address": 0.07874,
+      "published recipe": 0.28366,
+      "published recipe, tuned": 0.46945,
+      "full method": 0.65193
+    },
+    {
+      "favourite address": 0.18005,
+      "published recipe": 0.33676,
+      "published recipe, tuned": 0.45392,
+      "full method": 0.6903
+    },
+    {
+      "favourite address": 0.41234,
+      "published recipe": 0.37961,
+      "published recipe, tuned": 0.58254,
+      "full method": 0.61001
+    },
+    {
+      "favourite address": 0.26677,
+      "published recipe": 0.29817,
+      "published recipe, tuned": 0.46689,
+      "full method": 0.63107
+    },
+    {
+      "favourite address": 0.06515,
+      "published recipe": 0.44255,
+      "published recipe, tuned": 0.50826,
+      "full method": 0.58562
+    },
+    {
+      "favourite address": 0.24409,
+      "published recipe": 0.32225,
+      "published recipe, tuned": 0.38476,
+      "full method": 0.72298
+    },
+    {
+      "favourite address": 0.07626,
+      "published recipe": 0.42752,
+      "published recipe, tuned": 0.39356,
+      "full method": 0.63995
+    },
+    {
+      "favourite address": 0.12008,
+      "published recipe": 0.14384,
+      "published recipe, tuned": 0.3663,
+      "full method": 0.46502
+    },
+    {
+      "favourite address": 0.38085,
+      "published recipe": 0.13831,
+      "published recipe, tuned": 0.32642,
+      "full method": 0.42277
+    },
+    {
+      "favourite address": 0.25377,
+      "published recipe": 0.24852,
+      "published recipe, tuned": 0.52072,
+      "full method": 0.57472
+    },
+    {
+      "favourite address": 0.33184,
+      "published recipe": 0.31298,
+      "published recipe, tuned": 0.35677,
+      "full method": 0.69141
+    },
+    {
+      "favourite address": 0.17766,
+      "published recipe": 0.36139,
+      "published recipe, tuned": 0.59902,
+      "full method": 0.77902
+    },
+    {
+      "favourite address": 0.53086,
+      "published recipe": 0.50198,
+      "published recipe, tuned": 0.63195,
+      "full method": 0.82012
+    },
+    {
+      "favourite address": 0.41324,
+      "published recipe": 0.16164,
+      "published recipe, tuned": 0.3957,
+      "full method": 0.51517
+    },
+    {
+      "favourite address": 0.57543,
+      "published recipe": 0.35766,
+      "published recipe, tuned": 0.50362,
+      "full method": 0.79235
+    },
+    {
+      "favourite address": 0.2088,
+      "published recipe": 0.18547,
+      "published recipe, tuned": 0.36321,
+      "full method": 0.4986
+    },
+    {
+      "favourite address": 0.08037,
+      "published recipe": 0.42353,
+      "published recipe, tuned": 0.3911,
+      "full method": 0.61237
+    },
+    {
+      "favourite address": 0.43243,
+      "published recipe": 0.27971,
+      "published recipe, tuned": 0.1701,
+      "full method": 0.55364
+    },
+    {
+      "favourite address": 0.06678,
+      "published recipe": 0.22915,
+      "published recipe, tuned": 0.36719,
+      "full method": 0.59567
+    },
+    {
+      "favourite address": 0.25016,
+      "published recipe": 0.22938,
+      "published recipe, tuned": 0.46511,
+      "full method": 0.55683
+    },
+    {
+      "favourite address": 0.42543,
+      "published recipe": 0.50142,
+      "published recipe, tuned": 0.73815,
+      "full method": 0.86075
+    },
+    {
+      "favourite address": 0.3417,
+      "published recipe": 0.26505,
+      "published recipe, tuned": 0.43446,
+      "full method": 0.66871
+    },
+    {
+      "favourite address": 0.21275,
+      "published recipe": 0.28859,
+      "published recipe, tuned": 0.46011,
+      "full method": 0.51858
+    },
+    {
+      "favourite address": 0.06818,
+      "published recipe": 0.15606,
+      "published recipe, tuned": 0.28599,
+      "full method": 0.4831
+    },
+    {
+      "favourite address": 0.40395,
+      "published recipe": 0.22719,
+      "published recipe, tuned": 0.24514,
+      "full method": 0.73498
+    }
+  ],
+  "town_size": {
+    "500": {
+      "full": {
+        "mean": 0.71072,
+        "plus_minus": 0.06995
+      },
+      "split crowds": {
+        "mean": 0.64832,
+        "plus_minus": 0.11443
+      },
+      "shared addresses": {
+        "mean": 1.0,
+        "plus_minus": 0.0
+      }
+    },
+    "2000": {
+      "full": {
+        "mean": 0.75653,
+        "plus_minus": 0.00623
+      },
+      "split crowds": {
+        "mean": 0.6051,
+        "plus_minus": 0.02096
+      },
+      "shared addresses": {
+        "mean": 3.0,
+        "plus_minus": 0.0
+      }
+    },
+    "10000": {
+      "full": {
+        "mean": 0.76044,
+        "plus_minus": 0.00456
+      },
+      "split crowds": {
+        "mean": 0.77429,
+        "plus_minus": 0.00429
+      },
+      "shared addresses": {
+        "mean": 15.0,
+        "plus_minus": 0.0
+      }
+    }
+  }
+}

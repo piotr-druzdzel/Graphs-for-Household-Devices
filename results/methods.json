@@ -1,0 +1,912 @@
+{
+  "towns": 10,
+  "largest_group": {
+    "mean": 0.873,
+    "plus_minus": 0.00231
+  },
+  "methods": {
+    "same address, any time": {
+      "precision": {
+        "mean": 0.00075,
+        "plus_minus": 1e-05
+      },
+      "recall": {
+        "mean": 0.96467,
+        "plus_minus": 0.00206
+      },
+      "f1": {
+        "mean": 0.00149,
+        "plus_minus": 2e-05
+      },
+      "bcubed_precision": {
+        "mean": 0.00121,
+        "plus_minus": 6e-05
+      },
+      "bcubed_recall": {
+        "mean": 0.96767,
+        "plus_minus": 0.00142
+      },
+      "bcubed_f1": {
+        "mean": 0.00241,
+        "plus_minus": 0.00012
+      },
+      "exact": {
+        "mean": 0.00015,
+        "plus_minus": 0.00018
+      }
+    },
+    "same address, same day": {
+      "precision": {
+        "mean": 0.00075,
+        "plus_minus": 1e-05
+      },
+      "recall": {
+        "mean": 0.95698,
+        "plus_minus": 0.00218
+      },
+      "f1": {
+        "mean": 0.0015,
+        "plus_minus": 2e-05
+      },
+      "bcubed_precision": {
+        "mean": 0.00743,
+        "plus_minus": 0.00061
+      },
+      "bcubed_recall": {
+        "mean": 0.95893,
+        "plus_minus": 0.00168
+      },
+      "bcubed_f1": {
+        "mean": 0.01475,
+        "plus_minus": 0.0012
+      },
+      "exact": {
+        "mean": 0.00062,
+        "plus_minus": 0.00034
+      }
+    },
+    "quiet addresses only": {
+      "precision": {
+        "mean": 0.00387,
+        "plus_minus": 0.00023
+      },
+      "recall": {
+        "mean": 0.04988,
+        "plus_minus": 0.00225
+      },
+      "f1": {
+        "mean": 0.00718,
+        "plus_minus": 0.00039
+      },
+      "bcubed_precision": {
+        "mean": 0.87572,
+        "plus_minus": 0.00367
+      },
+      "bcubed_recall": {
+        "mean": 0.20214,
+        "plus_minus": 0.00287
+      },
+      "bcubed_f1": {
+        "mean": 0.32843,
+        "plus_minus": 0.00358
+      },
+      "exact": {
+        "mean": 0.04235,
+        "plus_minus": 0.00345
+      }
+    },
+    "met on several days": {
+      "precision": {
+        "mean": 0.45162,
+        "plus_minus": 0.01852
+      },
+      "recall": {
+        "mean": 0.1525,
+        "plus_minus": 0.00447
+      },
+      "f1": {
+        "mean": 0.22788,
+        "plus_minus": 0.00635
+      },
+      "bcubed_precision": {
+        "mean": 0.94991,
+        "plus_minus": 0.00272
+      },
+      "bcubed_recall": {
+        "mean": 0.30138,
+        "plus_minus": 0.00453
+      },
+      "bcubed_f1": {
+        "mean": 0.45755,
+        "plus_minus": 0.00532
+      },
+      "exact": {
+        "mean": 0.11072,
+        "plus_minus": 0.00458
+      }
+    },
+    "met on enough of their days": {
+      "precision": {
+        "mean": 0.66792,
+        "plus_minus": 0.05859
+      },
+      "recall": {
+        "mean": 0.40247,
+        "plus_minus": 0.01317
+      },
+      "f1": {
+        "mean": 0.50043,
+        "plus_minus": 0.02099
+      },
+      "bcubed_precision": {
+        "mean": 0.9384,
+        "plus_minus": 0.00469
+      },
+      "bcubed_recall": {
+        "mean": 0.47297,
+        "plus_minus": 0.00765
+      },
+      "bcubed_f1": {
+        "mean": 0.62886,
+        "plus_minus": 0.00644
+      },
+      "exact": {
+        "mean": 0.16159,
+        "plus_minus": 0.0061
+      }
+    },
+    "best groups, not links": {
+      "precision": {
+        "mean": 0.93752,
+        "plus_minus": 0.0038
+      },
+      "recall": {
+        "mean": 0.62161,
+        "plus_minus": 0.00804
+      },
+      "f1": {
+        "mean": 0.7475,
+        "plus_minus": 0.00613
+      },
+      "bcubed_precision": {
+        "mean": 0.95274,
+        "plus_minus": 0.00185
+      },
+      "bcubed_recall": {
+        "mean": 0.67214,
+        "plus_minus": 0.00606
+      },
+      "bcubed_f1": {
+        "mean": 0.78818,
+        "plus_minus": 0.00427
+      },
+      "exact": {
+        "mean": 0.42987,
+        "plus_minus": 0.00775
+      }
+    },
+    "full method": {
+      "precision": {
+        "mean": 0.94952,
+        "plus_minus": 0.00384
+      },
+      "recall": {
+        "mean": 0.62699,
+        "plus_minus": 0.00775
+      },
+      "f1": {
+        "mean": 0.75521,
+        "plus_minus": 0.0059
+      },
+      "bcubed_precision": {
+        "mean": 0.96384,
+        "plus_minus": 0.00171
+      },
+      "bcubed_recall": {
+        "mean": 0.6758,
+        "plus_minus": 0.00582
+      },
+      "bcubed_f1": {
+        "mean": 0.7945,
+        "plus_minus": 0.00392
+      },
+      "exact": {
+        "mean": 0.45502,
+        "plus_minus": 0.00692
+      }
+    },
+    "favourite address": {
+      "precision": {
+        "mean": 0.6372,
+        "plus_minus": 0.01919
+      },
+      "recall": {
+        "mean": 0.42252,
+        "plus_minus": 0.01218
+      },
+      "f1": {
+        "mean": 0.508,
+        "plus_minus": 0.01372
+      },
+      "bcubed_precision": {
+        "mean": 0.76472,
+        "plus_minus": 0.00902
+      },
+      "bcubed_recall": {
+        "mean": 0.49832,
+        "plus_minus": 0.00702
+      },
+      "bcubed_f1": {
+        "mean": 0.6034,
+        "plus_minus": 0.00743
+      },
+      "exact": {
+        "mean": 0.20937,
+        "plus_minus": 0.0054
+      }
+    },
+    "published recipe": {
+      "precision": {
+        "mean": 0.65123,
+        "plus_minus": 0.14498
+      },
+      "recall": {
+        "mean": 0.29799,
+        "plus_minus": 0.00695
+      },
+      "f1": {
+        "mean": 0.40054,
+        "plus_minus": 0.02977
+      },
+      "bcubed_precision": {
+        "mean": 0.9491,
+        "plus_minus": 0.00164
+      },
+      "bcubed_recall": {
+        "mean": 0.45567,
+        "plus_minus": 0.0058
+      },
+      "bcubed_f1": {
+        "mean": 0.61569,
+        "plus_minus": 0.00535
+      },
+      "exact": {
+        "mean": 0.24328,
+        "plus_minus": 0.00606
+      }
+    },
+    "published recipe, tuned": {
+      "precision": {
+        "mean": 0.81944,
+        "plus_minus": 0.07894
+      },
+      "recall": {
+        "mean": 0.44269,
+        "plus_minus": 0.01294
+      },
+      "f1": {
+        "mean": 0.57129,
+        "plus_minus": 0.0243
+      },
+      "bcubed_precision": {
+        "mean": 0.91499,
+        "plus_minus": 0.00158
+      },
+      "bcubed_recall": {
+        "mean": 0.57366,
+        "plus_minus": 0.00825
+      },
+      "bcubed_f1": {
+        "mean": 0.70513,
+        "plus_minus": 0.00621
+      },
+      "exact": {
+        "mean": 0.27393,
+        "plus_minus": 0.00553
+      }
+    },
+    "no crowd limit": {
+      "precision": {
+        "mean": 0.03701,
+        "plus_minus": 0.00251
+      },
+      "recall": {
+        "mean": 0.62499,
+        "plus_minus": 0.00649
+      },
+      "f1": {
+        "mean": 0.06985,
+        "plus_minus": 0.00444
+      },
+      "bcubed_precision": {
+        "mean": 0.63418,
+        "plus_minus": 0.00588
+      },
+      "bcubed_recall": {
+        "mean": 0.67797,
+        "plus_minus": 0.00482
+      },
+      "bcubed_f1": {
+        "mean": 0.65532,
+        "plus_minus": 0.00476
+      },
+      "exact": {
+        "mean": 0.25685,
+        "plus_minus": 0.00936
+      }
+    },
+    "no days": {
+      "precision": {
+        "mean": 0.65565,
+        "plus_minus": 0.01009
+      },
+      "recall": {
+        "mean": 0.4136,
+        "plus_minus": 0.0092
+      },
+      "f1": {
+        "mean": 0.50715,
+        "plus_minus": 0.00896
+      },
+      "bcubed_precision": {
+        "mean": 0.82667,
+        "plus_minus": 0.00377
+      },
+      "bcubed_recall": {
+        "mean": 0.49203,
+        "plus_minus": 0.00651
+      },
+      "bcubed_f1": {
+        "mean": 0.61685,
+        "plus_minus": 0.00549
+      },
+      "exact": {
+        "mean": 0.08479,
+        "plus_minus": 0.0041
+      }
+    },
+    "a fixed number of days": {
+      "precision": {
+        "mean": 0.6193,
+        "plus_minus": 0.00824
+      },
+      "recall": {
+        "mean": 0.60346,
+        "plus_minus": 0.00754
+      },
+      "f1": {
+        "mean": 0.61123,
+        "plus_minus": 0.00689
+      },
+      "bcubed_precision": {
+        "mean": 0.87199,
+        "plus_minus": 0.00215
+      },
+      "bcubed_recall": {
+        "mean": 0.66476,
+        "plus_minus": 0.00566
+      },
+      "bcubed_f1": {
+        "mean": 0.75438,
+        "plus_minus": 0.0038
+      },
+      "exact": {
+        "mean": 0.21547,
+        "plus_minus": 0.00818
+      }
+    },
+    "single links": {
+      "precision": {
+        "mean": 0.54477,
+        "plus_minus": 0.05909
+      },
+      "recall": {
+        "mean": 0.46014,
+        "plus_minus": 0.01402
+      },
+      "f1": {
+        "mean": 0.49613,
+        "plus_minus": 0.02361
+      },
+      "bcubed_precision": {
+        "mean": 0.92765,
+        "plus_minus": 0.00592
+      },
+      "bcubed_recall": {
+        "mean": 0.53407,
+        "plus_minus": 0.0093
+      },
+      "bcubed_f1": {
+        "mean": 0.67775,
+        "plus_minus": 0.00693
+      },
+      "exact": {
+        "mean": 0.23467,
+        "plus_minus": 0.00672
+      }
+    },
+    "weaker when crowded": {
+      "precision": {
+        "mean": 0.95023,
+        "plus_minus": 0.00325
+      },
+      "recall": {
+        "mean": 0.6358,
+        "plus_minus": 0.00803
+      },
+      "f1": {
+        "mean": 0.76179,
+        "plus_minus": 0.00588
+      },
+      "bcubed_precision": {
+        "mean": 0.95661,
+        "plus_minus": 0.00197
+      },
+      "bcubed_recall": {
+        "mean": 0.68636,
+        "plus_minus": 0.00611
+      },
+      "bcubed_f1": {
+        "mean": 0.79922,
+        "plus_minus": 0.00386
+      },
+      "exact": {
+        "mean": 0.44431,
+        "plus_minus": 0.00535
+      }
+    },
+    "modularity": {
+      "precision": {
+        "mean": 0.85079,
+        "plus_minus": 0.0058
+      },
+      "recall": {
+        "mean": 0.6439,
+        "plus_minus": 0.00768
+      },
+      "f1": {
+        "mean": 0.73295,
+        "plus_minus": 0.00494
+      },
+      "bcubed_precision": {
+        "mean": 0.8787,
+        "plus_minus": 0.00323
+      },
+      "bcubed_recall": {
+        "mean": 0.69138,
+        "plus_minus": 0.0058
+      },
+      "bcubed_f1": {
+        "mean": 0.77383,
+        "plus_minus": 0.00349
+      },
+      "exact": {
+        "mean": 0.25409,
+        "plus_minus": 0.00604
+      }
+    },
+    "devices first": {
+      "precision": {
+        "mean": 0.94895,
+        "plus_minus": 0.00361
+      },
+      "recall": {
+        "mean": 0.6291,
+        "plus_minus": 0.00787
+      },
+      "f1": {
+        "mean": 0.75656,
+        "plus_minus": 0.00586
+      },
+      "bcubed_precision": {
+        "mean": 0.96387,
+        "plus_minus": 0.00172
+      },
+      "bcubed_recall": {
+        "mean": 0.67728,
+        "plus_minus": 0.00575
+      },
+      "bcubed_f1": {
+        "mean": 0.79553,
+        "plus_minus": 0.00385
+      },
+      "exact": {
+        "mean": 0.45627,
+        "plus_minus": 0.00686
+      }
+    },
+    "split crowds": {
+      "precision": {
+        "mean": 0.94498,
+        "plus_minus": 0.00385
+      },
+      "recall": {
+        "mean": 0.62744,
+        "plus_minus": 0.00778
+      },
+      "f1": {
+        "mean": 0.7541,
+        "plus_minus": 0.00596
+      },
+      "bcubed_precision": {
+        "mean": 0.94659,
+        "plus_minus": 0.0019
+      },
+      "bcubed_recall": {
+        "mean": 0.67633,
+        "plus_minus": 0.00579
+      },
+      "bcubed_f1": {
+        "mean": 0.78893,
+        "plus_minus": 0.00409
+      },
+      "exact": {
+        "mean": 0.45694,
+        "plus_minus": 0.00707
+      }
+    }
+  },
+  "gain": {
+    "same address, any time": {
+      "mean": 0.75372,
+      "plus_minus": 0.0059
+    },
+    "same address, same day": {
+      "mean": 0.75371,
+      "plus_minus": 0.0059
+    },
+    "quiet addresses only": {
+      "mean": 0.74803,
+      "plus_minus": 0.00595
+    },
+    "met on several days": {
+      "mean": 0.52733,
+      "plus_minus": 0.00747
+    },
+    "met on enough of their days": {
+      "mean": 0.25478,
+      "plus_minus": 0.02093
+    },
+    "best groups, not links": {
+      "mean": 0.00771,
+      "plus_minus": 0.00291
+    },
+    "favourite address": {
+      "mean": 0.24721,
+      "plus_minus": 0.0128
+    },
+    "published recipe": {
+      "mean": 0.35467,
+      "plus_minus": 0.02874
+    },
+    "published recipe, tuned": {
+      "mean": 0.18392,
+      "plus_minus": 0.02543
+    },
+    "no crowd limit": {
+      "mean": 0.68536,
+      "plus_minus": 0.00562
+    },
+    "no days": {
+      "mean": 0.24806,
+      "plus_minus": 0.01087
+    },
+    "a fixed number of days": {
+      "mean": 0.14398,
+      "plus_minus": 0.0035
+    },
+    "single links": {
+      "mean": 0.25908,
+      "plus_minus": 0.02277
+    },
+    "weaker when crowded": {
+      "mean": -0.00658,
+      "plus_minus": 0.00189
+    },
+    "modularity": {
+      "mean": 0.02226,
+      "plus_minus": 0.00217
+    },
+    "devices first": {
+      "mean": -0.00135,
+      "plus_minus": 0.00048
+    },
+    "split crowds": {
+      "mean": 0.00111,
+      "plus_minus": 0.00021
+    }
+  },
+  "full_f1_by_town": {
+    "101": 0.75438,
+    "102": 0.75592,
+    "103": 0.75929,
+    "104": 0.73676,
+    "105": 0.75697,
+    "106": 0.76286,
+    "107": 0.75956,
+    "108": 0.76157,
+    "109": 0.76003,
+    "110": 0.74476
+  },
+  "random_starts": {
+    "starts": 20,
+    "lowest": 0.75397,
+    "highest": 0.75514
+  },
+  "signals": {
+    "network type": {
+      "precision": {
+        "mean": 0.98222,
+        "plus_minus": 0.00148
+      },
+      "recall": {
+        "mean": 0.62552,
+        "plus_minus": 0.00757
+      },
+      "f1": {
+        "mean": 0.76426,
+        "plus_minus": 0.00569
+      },
+      "bcubed_precision": {
+        "mean": 0.98556,
+        "plus_minus": 0.00079
+      },
+      "bcubed_recall": {
+        "mean": 0.67454,
+        "plus_minus": 0.00576
+      },
+      "bcubed_f1": {
+        "mean": 0.80089,
+        "plus_minus": 0.00399
+      },
+      "exact": {
+        "mean": 0.45575,
+        "plus_minus": 0.00704
+      }
+    },
+    "port blocks": {
+      "precision": {
+        "mean": 0.96035,
+        "plus_minus": 0.00312
+      },
+      "recall": {
+        "mean": 0.81403,
+        "plus_minus": 0.00609
+      },
+      "f1": {
+        "mean": 0.88114,
+        "plus_minus": 0.00445
+      },
+      "bcubed_precision": {
+        "mean": 0.9648,
+        "plus_minus": 0.00187
+      },
+      "bcubed_recall": {
+        "mean": 0.84718,
+        "plus_minus": 0.00391
+      },
+      "bcubed_f1": {
+        "mean": 0.90216,
+        "plus_minus": 0.00282
+      },
+      "exact": {
+        "mean": 0.5842,
+        "plus_minus": 0.00941
+      }
+    }
+  },
+  "ceilings": {
+    "this log": {
+      "precision": {
+        "mean": 1.0,
+        "plus_minus": 0.0
+      },
+      "recall": {
+        "mean": 0.66398,
+        "plus_minus": 0.0089
+      },
+      "f1": {
+        "mean": 0.798,
+        "plus_minus": 0.00646
+      },
+      "bcubed_precision": {
+        "mean": 1.0,
+        "plus_minus": 0.0
+      },
+      "bcubed_recall": {
+        "mean": 0.71111,
+        "plus_minus": 0.00615
+      },
+      "bcubed_f1": {
+        "mean": 0.83114,
+        "plus_minus": 0.0042
+      },
+      "exact": {
+        "mean": 0.57921,
+        "plus_minus": 0.00481
+      }
+    },
+    "port blocks": {
+      "precision": {
+        "mean": 1.0,
+        "plus_minus": 0.0
+      },
+      "recall": {
+        "mean": 0.88413,
+        "plus_minus": 0.00404
+      },
+      "f1": {
+        "mean": 0.9385,
+        "plus_minus": 0.00227
+      },
+      "bcubed_precision": {
+        "mean": 1.0,
+        "plus_minus": 0.0
+      },
+      "bcubed_recall": {
+        "mean": 0.91143,
+        "plus_minus": 0.00218
+      },
+      "bcubed_f1": {
+        "mean": 0.95366,
+        "plus_minus": 0.00119
+      },
+      "exact": {
+        "mean": 0.76335,
+        "plus_minus": 0.00556
+      }
+    }
+  },
+  "pairs": {
+    "found": {
+      "mean": 0.62699,
+      "plus_minus": 0.00775
+    },
+    "no_own_address": {
+      "mean": 0.24896,
+      "plus_minus": 0.01193
+    },
+    "never_at_home": {
+      "mean": 0.08532,
+      "plus_minus": 0.00465
+    },
+    "too_few_meetings": {
+      "mean": 0.03874,
+      "plus_minus": 0.00276
+    }
+  },
+  "wrong_pairs": {
+    "VPNs": {
+      "mean": 0.496,
+      "plus_minus": 0.03804
+    },
+    "visits to other homes": {
+      "mean": 0.34076,
+      "plus_minus": 0.02435
+    },
+    "crawlers": {
+      "mean": 0.15568,
+      "plus_minus": 0.0373
+    },
+    "offices": {
+      "mean": 0.00236,
+      "plus_minus": 0.00179
+    },
+    "public Wi-Fi": {
+      "mean": 0.0052,
+      "plus_minus": 0.0016
+    }
+  },
+  "devices": {
+    "cookies": {
+      "mean": 8.36674,
+      "plus_minus": 0.11204
+    },
+    "devices_found": {
+      "mean": 5.73672,
+      "plus_minus": 0.05824
+    },
+    "devices_true": {
+      "mean": 4.60989,
+      "plus_minus": 0.04677
+    },
+    "right_if_counting_cookies": {
+      "mean": 0.14733,
+      "plus_minus": 0.00589
+    },
+    "right_after_joining": {
+      "mean": 0.3134,
+      "plus_minus": 0.00771
+    },
+    "at_most_one_off": {
+      "mean": 0.69939,
+      "plus_minus": 0.00973
+    }
+  },
+  "home_size": {
+    "1": {
+      "homes": {
+        "mean": 647.1,
+        "plus_minus": 12.57373
+      },
+      "recall": {
+        "mean": 0.51882,
+        "plus_minus": 0.01606
+      },
+      "exact": {
+        "mean": 0.47377,
+        "plus_minus": 0.01743
+      }
+    },
+    "2": {
+      "homes": {
+        "mean": 597.4,
+        "plus_minus": 10.58397
+      },
+      "recall": {
+        "mean": 0.61183,
+        "plus_minus": 0.01197
+      },
+      "exact": {
+        "mean": 0.49784,
+        "plus_minus": 0.01538
+      }
+    },
+    "3": {
+      "homes": {
+        "mean": 304.8,
+        "plus_minus": 8.9138
+      },
+      "recall": {
+        "mean": 0.64974,
+        "plus_minus": 0.02826
+      },
+      "exact": {
+        "mean": 0.44873,
+        "plus_minus": 0.01325
+      }
+    },
+    "4": {
+      "homes": {
+        "mean": 255.7,
+        "plus_minus": 13.31424
+      },
+      "recall": {
+        "mean": 0.63548,
+        "plus_minus": 0.01834
+      },
+      "exact": {
+        "mean": 0.38474,
+        "plus_minus": 0.02532
+      }
+    },
+    "5": {
+      "homes": {
+        "mean": 85.7,
+        "plus_minus": 7.01706
+      },
+      "recall": {
+        "mean": 0.64306,
+        "plus_minus": 0.02527
+      },
+      "exact": {
+        "mean": 0.32822,
+        "plus_minus": 0.03545
+      }
+    },
+    "6": {
+      "homes": {
+        "mean": 41.3,
+        "plus_minus": 3.58527
+      },
+      "recall": {
+        "mean": 0.66926,
+        "plus_minus": 0.04718
+      },
+      "exact": {
+        "mean": 0.28152,
+        "plus_minus": 0.04845
+      }
+    }
+  }
+}

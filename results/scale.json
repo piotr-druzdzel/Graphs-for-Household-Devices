@@ -1,0 +1,52 @@
+{
+  "machine": {
+    "processor": "Apple M5 Pro",
+    "threads": 4
+  },
+  "runs": [
+    {
+      "homes": 300,
+      "events": 203228,
+      "cookies": 3541,
+      "seconds": 0.03508,
+      "megabytes": 165.3125,
+      "meetings_with_limit": 41595,
+      "meetings_without_limit": 857349,
+      "largest_crowd": 158
+    },
+    {
+      "homes": 1500,
+      "events": 1059419,
+      "cookies": 17254,
+      "seconds": 0.13273,
+      "megabytes": 337.79688,
+      "meetings_with_limit": 232614,
+      "meetings_without_limit": 7998173,
+      "largest_crowd": 266,
+      "without_limit": {
+        "seconds": 2.08566,
+        "megabytes": 1184.76562
+      }
+    },
+    {
+      "homes": 5000,
+      "events": 3553300,
+      "cookies": 56451,
+      "seconds": 0.47964,
+      "megabytes": 520.54688,
+      "meetings_with_limit": 742964,
+      "meetings_without_limit": 31439207,
+      "largest_crowd": 426
+    },
+    {
+      "homes": 15000,
+      "events": 10618203,
+      "cookies": 171363,
+      "seconds": 1.91565,
+      "megabytes": 1590.0,
+      "meetings_with_limit": 2333082,
+      "meetings_without_limit": 90548047,
+      "largest_crowd": 494
+    }
+  ]
+}
